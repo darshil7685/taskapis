@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+
+# Secrets — use .env.example as the template
+.env
+.env.*
+!.env.example
